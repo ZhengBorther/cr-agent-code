@@ -22,6 +22,6 @@ func newUser(id string, name string, age int, address string,
 		Address: address,
 		Phone: phone,
 		Email: email,
-		Passwd:<PASSWORD>,
+		Passwd: password,
 	}
 }
