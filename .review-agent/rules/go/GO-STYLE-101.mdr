@@ -1,0 +1,16 @@
+---
+id: GO-STYLE-101
+title: Go 函数业务参数超过4个时必须使用结构体
+language: go
+domains: [STYLE]
+severity: warning
+prompt_hint: >
+  检查新增或修改的 Go 函数与方法签名。允许 context.Context 作为首参；其余业务参数超过4个时，必须使用 Params、Options 或 Request 结构体封装。
+deprecated: false
+---
+
+# GO-STYLE-101 Go 函数业务参数超过4个时必须使用结构体
+
+## 规则说明
+
+当业务参数超过4个时，调用方应传入结构体，避免函数签名继续膨胀并降低后续变更成本。
